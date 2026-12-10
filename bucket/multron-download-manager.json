@@ -1,12 +1,12 @@
 {
-    "version": "1.1.1",
+    "version": "1.1.3",
     "description": "Fast, cross-platform multi-connection download manager with yt-dlp and BitTorrent support",
     "homepage": "https://github.com/Multron-Community/Multron-Download-Manager",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Multron-Community/Multron-Download-Manager/releases/download/v1.1.1/Multron-Download-Manager-1.1.1-x64-portable.zip",
-            "hash": "32c3c65c6dff7e1fde70f1e6f2eb66357d72b654d6db32066861802c944faf33",
+            "url": "https://github.com/Multron-Community/Multron-Download-Manager/releases/download/v1.1.3/Multron-Download-Manager-1.1.3-x64-portable.zip",
+            "hash": "c9e94dedcb50b2a6225abbfaf189eb45965e1b4c9c345028509c26b60ee321ad",
             "extract_dir": "Multron-Download-Manager"
         }
     },
